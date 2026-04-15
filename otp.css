@@ -1,0 +1,9 @@
+.mainbox{
+    height:470px;
+    width:380px;
+    background-color: rgb(203, 205, 206);
+    display: grid;
+    place-content: center;
+    gap:5px;
+}
+

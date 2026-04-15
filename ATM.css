@@ -1,0 +1,19 @@
+.mainbox{
+    height: 500px;
+    width: 500px;
+    background-color: rgb(74, 74, 72);
+    background-image: url("tech bg.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+button{
+    height: 100px;
+    width: 150px;
+    font-size: 25px;
+}

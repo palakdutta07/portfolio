@@ -1,0 +1,36 @@
+body {
+  background: #1e1e1e;
+  font-family: Arial;
+  color: white;
+  text-align: center;
+  background-image:url("moviebg2.jpeg") ;
+   background-size: cover;
+   background-repeat: no-repeat;
+}
+h1{
+  font-size: 65px;
+}
+p{
+  font-size:30px ;
+}
+.mainbox{
+  padding: 30px;
+  width: 300px;
+  margin: 150px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px black;
+}
+button {
+  padding: 10px 20px;
+  background: #a653d6;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 25px;
+}
+
+button:hover {
+  background:#a653d6;
+}

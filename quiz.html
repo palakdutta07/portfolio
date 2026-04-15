@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Quiz</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Let's Start The Quiz!</h1>
+
+    <!-- Q1 -->
+    <p>Who is known as the father of Indian Constitution?</p>
+    <label><input type="radio" name="q0" value="0"> Jawaharlal Nehru</label><br>
+    <label><input type="radio" name="q0" value="1"> Dr. B.R. Ambedkar</label><br>
+    <label><input type="radio" name="q0" value="2"> Sardar Patel</label><br>
+
+    <!-- Q2 -->
+    <p>What is the minimum age to become Prime Minister of India?</p>
+    <label><input type="radio" name="q1" value="0"> 30 yrs</label><br>
+    <label><input type="radio" name="q1" value="1"> 35 yrs</label><br>
+    <label><input type="radio" name="q1" value="2"> 25 yrs</label><br>
+
+    <!-- Q3 -->
+    <p>What is the tenure of Vice President of India?</p>
+    <label><input type="radio" name="q2" value="0"> 3 yrs</label><br>
+    <label><input type="radio" name="q2" value="1"> 5 yrs</label><br>
+    <label><input type="radio" name="q2" value="2"> 2 yrs</label><br>
+
+    <!-- Q4 -->
+    <p>Who appoints the Chief Election Commissioner of India?</p>
+    <label><input type="radio" name="q3" value="0"> Prime Minister</label><br>
+    <label><input type="radio" name="q3" value="1"> President</label><br>
+    <label><input type="radio" name="q3" value="2"> Parliament</label><br>
+
+    <br>
+    <button id="btn">Submit Test</button>
+
+    <h3 id="result"></h3>
+</div>
+
+<script>
+    let btn = document.getElementById("btn");
+
+    btn.addEventListener("click", checkScore);
+
+    function checkScore() {
+
+        let score = 0;
+
+        let q0 = document.querySelector('input[name="q0"]:checked');
+        let q1 = document.querySelector('input[name="q1"]:checked');
+        let q2 = document.querySelector('input[name="q2"]:checked');
+        let q3 = document.querySelector('input[name="q3"]:checked');
+
+        if (!q0 || !q1 || !q2 || !q3) {
+            alert("⚠️ Please attempt all questions");
+            return;
+        }
+
+        if (Number(q0.value) === 1) score++; 
+        if (Number(q1.value) === 2) score++; 
+        if (Number(q2.value) === 1) score++; 
+        if (Number(q3.value) === 1) score++; 
+
+        document.getElementById("result").innerText =
+            "🎯 Your Score = " + score + "/4";
+    }
+</script>
+
+</body>
+</html>

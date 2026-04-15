@@ -1,0 +1,49 @@
+.mainbox{
+    height: 1000px;
+    width: 100%;
+    background-image: url("bgimg.jpg");
+    
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+    height: 50px;
+    width: 100%;
+    border-color: rgb(24, 24, 24);
+    background-color: rgb(105, 97, 89);
+}
+.button{
+height: 35px;
+width: 50px;
+font-size: 20px;
+}
+h1{
+    font-size: large;
+    color: brown;
+}
+h2{
+    font-size: 55px;
+    font-display: block;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+}
+h3{
+     font-size: 55px;
+    font-display: block;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+}
+.box2{
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    background-image: url("images\ \(1\).jpeg");
+    border-color: black;
+    border-style: solid;
+}
+p{
+    font-size: 40px;
+    color: black;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills</title>
+
+  <link rel="stylesheet" href="skills.css">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h2 class="logo">ｐｏｒｔｆｏｌｉｏ</h2>
+
+  <ul id="menu">
+    <li><a href="index.html">𝐇𝐨𝐦𝐞</a></li>
+    <li><a href="about.html">𝐀𝐛𝐨𝐮𝐭</a></li>
+    <li><a href="projects.html">𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬</a></li>
+    <li><a href="skills.html" class="active">𝐒𝐤𝐢𝐥𝐥𝐬</a></li>
+    <li><a href="contact.html">𝐂𝐨𝐧𝐭𝐚𝐜𝐭</a></li>
+  </ul>
+
+  <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- Skills Section -->
+<section class="skills-page">
+  <h1 data-aos="fade-up">My Skills</h1>
+
+  <div class="skills-container">
+
+    <div class="skill" data-aos="fade-right">
+      <p>HTML</p>
+      <div class="progress">
+        <div class="progress-bar html"></div>
+      </div>
+    </div>
+
+    <div class="skill" data-aos="fade-right">
+      <p>CSS</p>
+      <div class="progress">
+        <div class="progress-bar css"></div>
+      </div>
+    </div>
+
+    <div class="skill" data-aos="fade-right">
+      <p>JavaScript</p>
+      <div class="progress">
+        <div class="progress-bar js"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Palak | All Rights Reserved</p>
+</footer>
+
+<script src="skills.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>

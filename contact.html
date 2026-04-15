@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+
+  <link rel="stylesheet" href="contact.css">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h2 class="logo">ｐｏｒｔｆｏｌｉｏ</h2>
+
+  <ul id="menu">
+    <li><a href="index.html">𝐇𝐨𝐦𝐞</a></li>
+    <li><a href="about.html">𝐀𝐛𝐨𝐮𝐭</a></li>
+    <li><a href="projects.html">𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬</a></li>
+    <li><a href="skills.html">𝐒𝐤𝐢𝐥𝐥𝐬</a></li>
+    <li><a href="contact.html" class="active">𝐂𝐨𝐧𝐭𝐚𝐜𝐭</a></li>
+  </ul>
+
+  <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- Contact Section -->
+<section class="contact-page">
+  <h1 data-aos="fade-up">Contact Me</h1>
+
+  <div class="contact-container">
+
+    <!-- Form -->
+    <form onsubmit="return validateForm()" data-aos="fade-right">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="email" id="email" placeholder="Your Email">
+      <textarea id="message" placeholder="Your Message"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <!-- Info -->
+    <div class="contact-info" data-aos="fade-left">
+      <p>📧 Email: palakdutta095@gmail.com</p>
+      <p>📞 Phone: +91 7719720551</p>
+      <p>📍 Location: India</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Palak | All Rights Reserved</p>
+</footer>
+
+<script src="contact.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>

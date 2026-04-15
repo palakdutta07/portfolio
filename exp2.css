@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 40px;
+}
+.mainbox{
+    height: 800px;
+    width: 100%;
+background-image: url("imgbgg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: aliceblue;
+}
+button{
+    padding: 10px 20px;
+    background-color: rgb(13, 81, 168);
+    color: white;
+    border: none;
+}

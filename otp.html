@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OTP Generator</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 100px;
+    }
+    #otp {
+      font-size: 24px;
+      margin: 20px;
+      font-weight: bold;
+      color: rgb(25, 29, 25);
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      
+    }
+    #Fill{
+        font-size: 24px;
+      margin: 20px;
+      font-weight: bold;
+      color: rgb(25, 29, 25);
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      
+    }
+  </style>
+</head>
+<link rel="stylesheet" href="otp.css">
+<body>
+    <div class="mainbox">
+
+  <h2>OTP Generator</h2>
+  <div id="otp">Click button to generate OTP</div>
+  <button onclick="generateOTP()">Generate OTP</button>
+  <div id="Fill">Click button to Enter OTP</div>
+  <button onclick="EnterOTP()">Enter OTP</button>
+    </div>
+
+ <script src="otp.js"></script>
+
+</body>
+</html>

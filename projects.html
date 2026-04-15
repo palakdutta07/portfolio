@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects</title>
+
+  <link rel="stylesheet" href="projects.css">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h2 class="logo">ｐｏｒｔｆｏｌｉｏ</h2>
+
+  <ul id="menu">
+    <li><a href="index.html">𝐇𝐨𝐦𝐞</a></li>
+    <li><a href="about.html">𝐀𝐛𝐨𝐮𝐭</a></li>
+    <li><a href="projects.html" class="active">𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬</a></li>
+    <li><a href="skills.html">𝐒𝐤𝐢𝐥𝐥𝐬</a></li>
+    <li><a href="contact.html">𝐂𝐨𝐧𝐭𝐚𝐜𝐭</a></li>
+  </ul>
+
+  <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- Heading -->
+<section class="projects-page">
+  <h1 data-aos="fade-up">My Projects</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filter-btns" data-aos="fade-up">
+    <button onclick="filterProjects('all')">All</button>
+    <button onclick="filterProjects('js')">JavaScript</button>
+    <button onclick="filterProjects('css')">CSS</button>
+  </div>
+
+  <!-- Projects -->
+  <div class="projects-container">
+
+    <div class="project-card js" data-aos="zoom-in">
+      <h3>Burger king clone website</h3>
+      <p>Responsive food ordering website using HTML,CSS & Javascript</p>
+      <a href="burgerking.html">Live</a>
+      <a href="#">Code</a>
+    </div>
+
+    <div class="project-card css" data-aos="zoom-in">
+      <h3>Landing Page</h3>
+      <p>Responsive design using CSS</p>
+      <a href="#">Live</a>
+      <a href="#">Code</a>
+    </div>
+
+    <div class="project-card js" data-aos="zoom-in">
+      <h3>Weather App</h3>
+      <p>API based project</p>
+      <a href="#">Live</a>
+      <a href="#">Code</a>
+    </div>
+    
+    <div class="project-card js" data-aos="zoom-in">
+      <h3>Interactive Quiz Website</h3>
+      <p>interactive quiz with score calculating using js</p>
+      <a href="quiz.html">Live</a>
+      <a href="#">Code</a>
+    </div>
+    
+    <div class="project-card js" data-aos="zoom-in">
+      <h3>Voting system Web App</h3>
+      <p>checks voting eligibility based on age using javascript</p>
+      <a href="vote.html">Live</a>
+      <a href="#">Code</a>
+    </div>
+
+    <div class="project-card js" data-aos="zoom-in">
+      <h3>Online Movie Ticket Booking System</h3>
+      <p>Movie ticket booking  interface with seat selection and dynamic pricing using javascript.</p>
+      <a href="movie.html">Live</a>
+      <a href="#">Code</a>
+    </div>
+    <div class="project-card js" data-aos="zoom-in">
+      <h3>Tour & travel Booking Website</h3>
+      <p>Travel website with destination cards,booking form and interactive UI using Javascript.</p>
+      <a href="Travel.html">Live</a>
+      <a href="#">Code</a>
+    </div>
+    <div class="project-card js" data-aos="zoom-in">
+      <h3>Smart Task Manager(To-do App)</h3>
+      <p>Task manager with add,delete,complete,andb filter features using javascript and local storage.</p>
+      <a href="todo.html">Live</a>
+      <a href="#">Code</a>
+    </div>
+    
+
+
+
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Palak | All Rights Reserved</p>
+</footer>
+
+<script src="projects.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>

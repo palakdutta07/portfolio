@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Home</title>
+
+  <link rel="stylesheet" href="index.css">
+
+  <!-- Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h2 class="logo"> ｐｏｒｔｆｏｌｉｏ </h2>
+
+  <ul id="menu">
+    <li><a href="index.html" class="active">𝐇𝐨𝐦𝐞</a></li>
+    <li><a href="about.html">𝐀𝐛𝐨𝐮𝐭</a></li>
+    <li><a href="projects.html">𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬</a></li>
+    <li><a href="skills.html">𝐒𝐤𝐢𝐥𝐥𝐬</a></li>
+    <li><a href="contact.html">𝐂𝐨𝐧𝐭𝐚𝐜𝐭</a></li>
+  </ul>
+
+  <!-- Mobile Menu Button -->
+  <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-text" data-aos="fade-up">
+    <h1>“𝐈’𝐦 𝐏𝐚𝐥𝐚𝐤 — 𝐚 𝐟𝐫𝐨𝐧𝐭𝐞𝐧𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫 𝐩𝐚𝐬𝐬𝐢𝐨𝐧𝐚𝐭𝐞 𝐚𝐛𝐨𝐮𝐭 𝐜𝐥𝐞𝐚𝐧 𝐔𝐈 𝐚𝐧𝐝 𝐬𝐦𝐚𝐫𝐭 𝐝𝐞𝐬𝐢𝐠𝐧.”</h1>
+    <h2><span id="typing"></span></h2>
+    <p>“𝐈 𝐛𝐮𝐢𝐥𝐝 𝐦𝐨𝐝𝐞𝐫𝐧 𝐚𝐧𝐝 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐯𝐞 𝐖𝐞𝐛𝐬𝐢𝐭𝐞𝐬.”</p>
+
+    <a href="projects.html" class="btn">𝗩𝗶𝗲𝘄 𝗪𝗼𝗿𝗸</a>
+  </div>
+</section>
+
+<!-- Featured Projects -->
+<section class="projects" data-aos="fade-up">
+  <h2>𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐝 𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬</h2>
+
+  <div class="project-container">
+    <div class="card">
+      <h3>To-Do App</h3>
+      <p>Task manager using JS</p>
+    </div>
+
+    <div class="card">
+      <h3>Calculator</h3>
+      <p>Simple UI calculator</p>
+    </div>
+
+    <div class="card">
+      <h3>Weather App</h3>
+      <p>API based project</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Palak | All Rights Reserved</p>
+</footer>
+
+<script src="index.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank Interest Calculator</title>
+    <link rel="stylesheet" href="bank.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🏦 Interest Calculator</h2>
+
+    <input type="number" id="principal" placeholder="Enter Amount"><br>
+    <input type="number" id="rate" placeholder="Enter Rate (%)"><br>
+    <input type="number" id="time" placeholder="Enter Time (years)"><br>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <h3 id="result"></h3>
+</div>
+<script>
+function calculate() {
+    let P = Number(document.getElementById("principal").value);
+    let R = Number(document.getElementById("rate").value);
+    let T = Number(document.getElementById("time").value);
+
+    let SI = (P * R * T) / 100;
+
+    document.getElementById("result").innerText =
+        "Simple Interest = ₹" + SI;
+}
+</script>
+
+<script type="module" src="bank.js"></script>
+
+</body>
+</html>

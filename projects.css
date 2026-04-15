@@ -1,0 +1,92 @@
+body{
+  background: linear-gradient(to right,#e0eafc,#cfdef3);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #111;
+  color: #fff8f8;
+  font-size: large;
+}
+
+nav ul {
+  display: flex;      /* 🔥 main fix */
+  list-style: none;
+  gap: 35px;
+  color: whitesmoke;
+}
+
+nav ul li a {
+  display: inline;
+  color: whitesmoke;
+  text-decoration: none;
+  font-size: 20px;
+
+}
+nav ul li a.active{
+  color: orange;
+  font-weight: bold;
+  border-bottom: 2px solid orange;
+}
+
+
+/* Projects Page */
+.projects-page {
+  padding: 50px;
+  text-align: center;
+}
+
+/* Filter Buttons */
+.filter-btns {
+  margin: 20px 0;
+}
+
+.filter-btns button {
+  padding: 8px 15px;
+  margin: 5px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* Projects Grid */
+.projects-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.project-card {
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f4f4f4;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+}
+
+/* Buttons */
+.project-card a {
+  display: inline-block;
+  margin: 5px;
+  text-decoration: none;
+  background: orange;
+  color: white;
+  padding: 5px 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .projects-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}

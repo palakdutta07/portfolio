@@ -1,0 +1,29 @@
+/* body{
+    height: vh;
+    margin: 0;
+    background-image: url("bk.bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.mainbox{
+    height: 850px;
+    width: 100%;
+    
+} */
+ body{
+    height: 100vh;
+    margin: 0;
+    background-image: url("bk.bg.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: rgb(37, 37, 34);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 150px;
+ }
+ h1{
+    text-decoration: wavy;
+ }
